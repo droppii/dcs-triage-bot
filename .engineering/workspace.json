@@ -1,0 +1,22 @@
+{
+  "partners": [
+    {
+      "beta": "none",
+      "name": "Lark Open API (sandbox Base/group)",
+      "production": "none",
+      "staging": "production",
+      "components": [
+        "dcs-triage-bot"
+      ]
+    },
+    {
+      "beta": "none",
+      "name": "Anthropic Claude (Claude Code CLI)",
+      "production": "none",
+      "staging": "production",
+      "components": [
+        "dcs-triage-bot"
+      ]
+    }
+  ]
+}
